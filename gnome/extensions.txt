@@ -1,1 +1,11 @@
 containers@royg
+clipboard-indicator@tudmotu.com
+caffeine@patapon.info
+dash-to-dock@micxgx.gmail.com
+compiz-windows-effect@hermes83.github.com
+arcmenu@arcmenu.com
+Vitals@CoreCoding.com
+gnomelets@mcast.gnomext.com
+app-hider@lynith.dev
+runcat@kolesnikov.se
+emoji-copy@felipeftn
